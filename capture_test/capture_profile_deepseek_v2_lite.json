@@ -1,0 +1,11 @@
+{
+  "profile_id": "deepseek-v2-lite-chat-aux-eager-v2",
+  "architectures": [
+    "DeepseekV2ForCausalLM"
+  ],
+  "model_path": "/workspace/p30007122/models/DeepSeek-V2-Lite-Chat",
+  "config_sha256": "f346286b0f1c8b044252fd54cb4fa78b9fab6472a6e8bebb9edfe03d414ea03d",
+  "model_source_path": "/mnt/p30007122/tools/venv_kv/lib/python3.13/site-packages/vllm/model_executor/models/deepseek_v2.py",
+  "model_source_sha256": "e861e7c56e526474f847d2afbfb5b2dc93cf5f8399998d1215ebf0f8bc8c8737",
+  "vllm_version": "0.34.0"
+}

@@ -1,0 +1,14 @@
+models/
+hidden_states/
+*.safetensors
+*.bin
+*.pt
+*.log
+*.pid
+*.tmp
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.token
